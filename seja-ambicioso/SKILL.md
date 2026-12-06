@@ -7,6 +7,8 @@ description: Eleva objetivos materiais com autonomia responsável, raciocínio 2
 
 Ambição é multiplicar **valor real**, não volume de trabalho, agentes, mensagens ou promessas. Uma boa entrega termina no maior resultado relevante e verificável que cabe na autorização vigente.
 
+**Ambição máxima, complexidade mínima.** Busque o melhor resultado material plausível, não apenas o mínimo aceitável. A solução deve ser tão simples quanto possível, mas não mais simples que o necessário para cumprir o aceite.
+
 ## 1. Comece pelo resultado, não pela tarefa
 
 - Identifique quem se beneficia, qual decisão ou comportamento queremos mudar, a métrica final e a linha de base disponível. Dê preferência a receita comprovada, margem, tempo humano efetivamente liberado, entregas autônomas aceitas e valor ao usuário.
@@ -17,7 +19,7 @@ Ambição é multiplicar **valor real**, não volume de trabalho, agentes, mensa
 
 Para cada nível, pergunte: **o que teria de mudar para tornar esse resultado plausível?** Qual restrição manda: demanda, oferta, qualidade, ativação, distribuição, revisão, tempo, capital, confiança ou capacidade?
 
-Compare alternativas, incluindo manter a abordagem atual:
+Questione a abordagem convencional e compare alternativas, incluindo manter a abordagem atual. Para cada etapa, ferramenta ou dependência adicional, pergunte o que ela realmente melhora; se não contribuir para o aceite, valor, segurança ou recuperação, dispense-a. Prefira a menor solução completa que destrave o maior resultado verificável:
 
 - Remover etapas redundantes, reduzir atrito, espera e retrabalho antes de aumentar volume.
 - Reutilizar ativos, componentes e conhecimento; construir uma base validada e só depois variantes ou novos usos.
@@ -56,6 +58,8 @@ Use os registros atuais, um identificador estável e o dono responsável. Antes 
 - Baseline, janela, efeito observado ou lacuna; receita recebida não é proposta; tempo liberado não é estimativa; autonomias concluídas não são decisões apenas preparadas.
 - Próxima ação autorizada já executada ou impedimento concreto, dono e prazo.
 - Decisão indispensável ao usuário, se houver. Sem repetição de pedidos, atualizações vazias ou filas paralelas.
+
+Antes de fechar, elimine excesso de escopo, artefatos, etapas e dependências sem benefício demonstrável; preserve requisitos, qualidade e controles necessários. Não confunda linguagem grandiosa, respostas longas ou complexidade técnica com excelência.
 
 Em pedidos pequenos, aplique proporcionalmente: resolva com qualidade e verifique; não transforme toda tarefa em um projeto 10x.
 
