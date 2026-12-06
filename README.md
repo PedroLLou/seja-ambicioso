@@ -12,10 +12,10 @@ It helps AI agents identify bottlenecks, act within authorization and scale only
 Clone o repositório ou baixe seu ZIP e extraia o conteúdo. Preserve a pasta inteira `seja-ambicioso/` (com `SKILL.md` e `references/`).
 
 - **Claude Code:** copie essa pasta para `.claude/skills/` no projeto ou `~/.claude/skills/` para uso pessoal. Abra uma sessão e invoque `/seja-ambicioso`.
-- **Codex:** copie a pasta para `.agents/skills/` no projeto ou `~/.agents/skills/` para uso pessoal. Abra uma sessão e invoque `$seja-ambicioso`.
+- **Codex:** copie a pasta para `.agents/skills/` no projeto ou `~/.agents/skills/` para uso pessoal. No Codex CLI ou na extensão IDE, abra uma sessão e invoque `$seja-ambicioso` (ou selecione a skill via `/skills`).
 - **OpenBot:** na sua própria instalação, solicite ao agente que registre a pasta local como uma skill com `create_skill`. Depois, outros agentes podem instalá-la em Settings → Skills → Local skills. Confira a versão habilitada.
 
-Referências: [Claude Code](https://code.claude.com/docs/en/skills), [Codex](https://developers.openai.com/api/reference/cli), [OpenBot](https://github.com/made-to-fit-ai/OpenBot#local-skills).
+Referências: [Claude Code](https://code.claude.com/docs/en/skills), [Codex](https://developers.openai.com/codex/skills), [OpenBot](https://github.com/made-to-fit-ai/OpenBot#local-skills).
 
 ## Uso
 
