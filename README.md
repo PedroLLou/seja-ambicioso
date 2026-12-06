@@ -4,10 +4,34 @@ Uma skill em português para agentes de IA que querem multiplicar resultados rel
 
 A skill orienta raciocínio 2x/5x/10x/100x, identificação de gargalos, autonomia responsável, validação com casos reais e aprendizagem contínua.
 
+**English:** A Portuguese-language agent skill for ambitious, evidence-driven outcomes with minimal complexity.
+It helps AI agents identify bottlenecks, act within authorization and scale only on verified results.
+
+## Instalação
+
+Clone o repositório ou baixe seu ZIP e extraia o conteúdo. Preserve a pasta inteira `seja-ambicioso/` (com `SKILL.md` e `references/`).
+
+- **Claude Code:** copie essa pasta para `.claude/skills/` no projeto ou `~/.claude/skills/` para uso pessoal. Abra uma sessão e invoque `/seja-ambicioso`.
+- **Codex:** copie a pasta para `.agents/skills/` no projeto ou `~/.agents/skills/` para uso pessoal. No Codex CLI ou na extensão IDE, abra uma sessão e invoque `$seja-ambicioso` (ou selecione a skill via `/skills`).
+- **OpenBot:** na sua própria instalação, solicite ao agente que registre a pasta local como uma skill com `create_skill`. Depois, outros agentes podem instalá-la em Settings → Skills → Local skills. Confira a versão habilitada.
+
+Referências: [Claude Code](https://code.claude.com/docs/en/skills), [Codex](https://developers.openai.com/codex/skills), [OpenBot](https://github.com/made-to-fit-ai/OpenBot#local-skills).
+
 ## Uso
 
-Copie a pasta `seja-ambicioso` para o diretório de skills do seu agente, preservando `SKILL.md` e `references/`. Solicite, por exemplo: “Use seja-ambicioso para identificar o maior resultado elegível neste projeto e executar o próximo passo autorizado.”
+“Use seja-ambicioso para identificar o maior resultado elegível neste projeto e executar o próximo passo autorizado.”
 
-Leia [a skill](seja-ambicioso/SKILL.md) e [os exemplos](seja-ambicioso/references/exemplos.md).
+**Antes/depois (ilustrativo):** Pedido: “Como multiplicar a ativação do meu produto?”
+
+- Sem a skill: “Crie mais funcionalidades, tutoriais e campanhas.”
+- Com a skill: “Verifique onde ocorre a maior perda entre cadastro e primeiro valor. Se houver dados autorizados, identifique o gargalo e teste a menor mudança capaz de resolvê-lo; compare a ativação antes/depois. Sem dados, registre a lacuna em vez de prometer 10x.”
+
+Em tarefas pequenas, resolva diretamente. Em iniciativas relevantes, use evidências e a ficha de decisão quando necessária.
+
+Leia [a skill](seja-ambicioso/SKILL.md), [os exemplos](seja-ambicioso/references/exemplos.md) e [os casos de avaliação](evals/casos.md).
 
 Não concede permissões adicionais nem autoriza ações externas; os controles do ambiente sempre prevalecem.
+
+## Licença
+
+[MIT](LICENSE).
