@@ -4,10 +4,10 @@
 
 Uma skill em português para agentes de IA que querem multiplicar resultados relevantes sem confundir ambição com volume, promessas ou permissões.
 
-A skill orienta raciocínio 2x/5x/10x/100x, identificação de gargalos, autonomia responsável, validação com casos reais e aprendizagem contínua.
+A skill orienta a recalcular o que ficou viável (altitude, profundidade, alcance e escala 2x/5x/10x/100x), definir a prova antes de agir, atacar gargalos, agir com autonomia no escopo, transformar correções repetidas em estrutura e escalar só com resultados reais. Princípio central: **a ambição vai até onde a prova alcança**.
 
 **English:** A Portuguese-language agent skill for ambitious, evidence-driven outcomes with minimal complexity.
-It helps AI agents identify bottlenecks, act within authorization and scale only on verified results.
+It helps AI agents aim for the largest verifiable result, define the oracle before acting, act within authorization and scale only on verified results.
 
 ## Instalação
 
@@ -42,7 +42,7 @@ Referências: [Claude Code](https://code.claude.com/docs/en/skills), [Codex](htt
 
 Em tarefas pequenas, resolva diretamente. Em iniciativas relevantes, use evidências e a ficha de decisão quando necessária.
 
-Leia [a skill](skills/seja-ambicioso/SKILL.md), [os exemplos](skills/seja-ambicioso/references/exemplos.md) e [os casos de avaliação](evals/casos.md).
+Leia [a skill](skills/seja-ambicioso/SKILL.md), [os exemplos](skills/seja-ambicioso/references/exemplos.md), [os casos de avaliação](evals/casos.md) e [os fundamentos e fontes](docs/fundamentos.md) (Lauren Tan, Felix Rieseberg, Dan Luu, Yossi Kreinin e pesquisa sobre desperdício em agentes).
 
 Não concede permissões adicionais nem autoriza ações externas; os controles do ambiente sempre prevalecem.
 
